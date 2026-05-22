@@ -14,6 +14,7 @@
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-fatkhl.github.io/portfolio-00ff41?style=flat-square&logo=googlechrome&logoColor=00ff41)](https://fatkhl.github.io/portfolio/)
 [![Twitter](https://img.shields.io/badge/𝕏_Follow-000000?style=flat-square&logo=x&logoColor=white)](https://twitter.com/)
 [![GitHub](https://img.shields.io/badge/GitHub-Fatkhl-181717?style=flat-square&logo=github)](https://github.com/Fatkhl)
+[![Telegram](https://img.shields.io/badge/📢_Dejavu_Airdrop-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/Dejavuairdrop)
 
 <br>
 
